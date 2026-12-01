@@ -3,6 +3,7 @@
   "extends": ["config:recommended"],
   "packageRules": [
     { "matchManagers": ["nuget"], "groupName": "NuGet packages" },
-    { "matchManagers": ["github-actions"], "groupName": "GitHub Actions" }
+    { "matchManagers": ["github-actions"], "groupName": "GitHub Actions" },
+    { "matchPackageNames": ["Microsoft.CodeAnalysis.CSharp"], "enabled": false }
   ]
 }
